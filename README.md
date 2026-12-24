@@ -19,7 +19,7 @@ python src/predict.py
 ```
 heart-disease-ml-benchmark/
 ├── data/
-│   └── heart_disease_sample.csv   # Generated if missing
+│   └── heart_disease_sample.csv   # Generated 
 ├── src/
 │   ├── train_benchmark.py         # End-to-end training & evaluation
 │   └── predict.py                 # Inference script using saved model
